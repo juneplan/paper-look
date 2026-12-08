@@ -1,0 +1,5 @@
+{
+  "name": "paper-look",
+  "owner": { "name": "juneplan" },
+  "plugins": [{ "name": "paper-look", "source": "./" }]
+}
